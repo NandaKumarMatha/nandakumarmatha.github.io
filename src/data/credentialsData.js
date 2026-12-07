@@ -1,5 +1,17 @@
 export const credentialsData = [
   {
+    id: "claude-certified-developer-foundations",
+    title: "Claude Certified Developer – Foundations",
+    issuer: "Anthropic | Credly",
+    issueDate: "December 02, 2026",
+    badgeImg: "https://images.credly.com/images/f101c6ac-8a2d-4220-b381-70e3e6c364e3/linkedin_thumb_blob",
+    certPdf: null,
+    verifyUrl: "https://www.credly.com/badges/753dc7d6-539c-48aa-8a12-ef1b8284a296/public_url",
+    category: "Certification",
+    glowColor: "#d97757",
+    description: "Validates the ability to build, integrate, and ship production applications and agents on Claude using the Claude API, Claude Code, custom tools, and MCP servers."
+  },
+  {
     id: "databricks-fundamentals",
     title: "Databricks Accredited Databricks Fundamentals",
     issuer: "Databricks Academy",
